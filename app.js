@@ -1,1 +1,1 @@
-# Git Assignment - My First Git Repository
+console.log('Hello World');
